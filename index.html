@@ -1,469 +1,112 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>CottonKotha | Shop Trendy T-Shirts Online in Bangladesh</title>
-    <meta
-      name="description"
-      content="Discover stylish everyday T-shirts from CottonKotha. Explore oversized, classic, and graphic T-shirt styles and contact us to order online in Bangladesh."
-    />
-    <meta name="theme-color" content="#175058" />
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content="CottonKotha | Shop Trendy T-Shirts Online in Bangladesh" />
-    <meta
-      property="og:description"
-      content="Premium comfort and everyday style from CottonKotha. Shop oversized, classic, and graphic T-shirts in Bangladesh."
-    />
-    <meta property="og:image" content="assets/hero-models.png" />
-    <meta property="og:url" content="https://example.com/" />
-    <link rel="canonical" href="https://example.com/" />
-    <link rel="icon" href="assets/logo.png" type="image/png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="style.css" />
-    <script src="script.js" defer></script>
-  </head>
-  <body>
-    <div class="sr-only" id="cartStatus" aria-live="polite"></div>
+<html lang="bn">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>CottonKotha — প্রিমিয়াম কটন টি-শার্ট | সারাদেশে ক্যাশ অন ডেলিভারি</title>
+<meta name="description" content="CottonKotha — বাংলাদেশে প্রিমিয়াম কটন টি-শার্ট অনলাইনে কিনুন। Oversized, Classic, Graphic ও Minimal টি-শার্ট, ক্যাশ অন ডেলিভারি ও সারাদেশে হোম ডেলিভারি।" />
+<meta name="theme-color" content="#175058" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="CottonKotha — প্রিমিয়াম কটন টি-শার্ট" />
+<meta property="og:description" content="আপনার স্টাইল, আপনার গল্প। প্রিমিয়াম কটন টি-শার্ট, ক্যাশ অন ডেলিভারি, সারাদেশে ডেলিভারি।" />
+<meta property="og:image" content="assets/hero-models.png" />
+<link rel="icon" href="assets/logo.png" type="image/png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+<script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#app">মূল কনটেন্টে যান</a>
+<div class="topbar" id="announcementBar">🚚 সারাদেশে ক্যাশ অন ডেলিভারি &nbsp;•&nbsp; ৳১,৫০০+ অর্ডারে ফ্রি ডেলিভারি &nbsp;•&nbsp; প্রোমো কোড <strong>COTTON10</strong> = ১০% ছাড়</div>
 
-    <header class="site-header" id="top">
-      <div class="container header-inner">
-        <a href="#home" class="brand" aria-label="CottonKotha home">
-          <img src="assets/logo.png" alt="CottonKotha logo" />
-          <span>CottonKotha</span>
-        </a>
-
-        <nav class="main-nav" aria-label="Main navigation">
-          <a href="#home">Home</a>
-          <a href="#products">Shop All</a>
-          <a href="#categories">Oversized Tees</a>
-          <a href="#products">Graphic Tees</a>
-          <a href="#products">Best Sellers</a>
-          <a href="#story">About Us</a>
-        </nav>
-
-        <div class="header-actions">
-          <button class="icon-button" id="headerSearchButton" type="button" aria-label="Search products">
-            <img src="assets/icons/search.svg" alt="" />
-          </button>
-          <a href="#footer" class="account-placeholder" aria-label="Account access coming soon">Account</a>
-          <button class="cart-button" id="cartToggle" type="button" aria-label="Open shopping cart">
-            <img src="assets/icons/cart.svg" alt="" />
-            <span>Bag</span>
-            <span class="cart-count" id="cartCount">0</span>
-          </button>
-        </div>
-
-        <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Toggle navigation menu">
-          <img src="assets/icons/menu.svg" alt="" />
-        </button>
-      </div>
-
-      <div class="mobile-menu" id="mobileMenu" hidden>
-        <nav aria-label="Mobile navigation">
-          <a href="#home">Home</a>
-          <a href="#products">Shop All</a>
-          <a href="#categories">Oversized Tees</a>
-          <a href="#products">Graphic Tees</a>
-          <a href="#products">Best Sellers</a>
-          <a href="#story">About Us</a>
-        </nav>
-      </div>
-    </header>
-
-    <main id="home">
-      <section class="hero-section">
-        <div class="container hero-grid">
-          <div class="hero-copy">
-            <p class="eyebrow">INTRODUCING COTTONKOTHA</p>
-            <h1>Your Style. Your Story.</h1>
-            <p class="hero-text">
-              Discover everyday T-shirts designed for comfort, confidence, and your own kind of style.
-            </p>
-            <div class="hero-actions">
-              <a href="#products" class="btn btn-primary">SHOP COLLECTION</a>
-              <a href="#products" class="btn btn-secondary">EXPLORE BEST SELLERS</a>
-            </div>
-            <div class="hero-meta">
-              <div>
-                <strong>Premium cotton</strong>
-                <span>soft, breathable feel</span>
-              </div>
-              <div>
-                <strong>Everyday fits</strong>
-                <span>for work, study, and weekends</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="hero-visual" aria-label="CottonKotha fashion models wearing oversized T-shirts">
-            <img src="assets/hero-models.png" alt="A male and female model wearing premium oversized CottonKotha T-shirts in a studio setting." />
-          </div>
-        </div>
-      </section>
-
-      <section class="category-section" id="categories">
-        <div class="container">
-          <div class="section-heading centered">
-            <p class="eyebrow eyebrow-dark">FIND YOUR EVERYDAY FIT</p>
-            <h2>Find Your Everyday Fit</h2>
-            <p>Explore the styles that make every day your own.</p>
-          </div>
-
-          <div class="category-grid">
-            <article class="category-card" data-category="Oversized Tees">
-              <img src="assets/products/oversized-tee.svg" alt="Oversized T-shirt lifestyle image" />
-              <div class="category-content">
-                <h3>Oversized T-Shirts</h3>
-                <p>Relaxed silhouettes with premium cotton comfort.</p>
-                <button type="button" class="text-link" data-category="Oversized Tees">EXPLORE</button>
-              </div>
-            </article>
-
-            <article class="category-card" data-category="Classic Cotton Tees">
-              <img src="assets/products/classic-crewneck.svg" alt="Classic cotton crewneck product image" />
-              <div class="category-content">
-                <h3>Classic Cotton Tees</h3>
-                <p>Simple staples for everyday layering and ease.</p>
-                <button type="button" class="text-link" data-category="Classic Cotton Tees">EXPLORE</button>
-              </div>
-            </article>
-
-            <article class="category-card" data-category="Graphic Tees">
-              <img src="assets/products/graphic-tee.svg" alt="Graphic T-shirt artwork" />
-              <div class="category-content">
-                <h3>Graphic T-Shirts</h3>
-                <p>Statement looks with minimalist, city-ready energy.</p>
-                <button type="button" class="text-link" data-category="Graphic Tees">EXPLORE</button>
-              </div>
-            </article>
-
-            <article class="category-card" data-category="Minimalist Essentials">
-              <img src="assets/products/minimal-tee.svg" alt="Minimalist essential T-shirt image" />
-              <div class="category-content">
-                <h3>Minimalist Essentials</h3>
-                <p>Clean, versatile shapes built for everyday rotation.</p>
-                <button type="button" class="text-link" data-category="Minimalist Essentials">EXPLORE</button>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="products-section" id="products">
-        <div class="container">
-          <div class="section-heading">
-            <p class="eyebrow eyebrow-dark">SHOP THE COLLECTION</p>
-            <h2>Made for Your Everyday</h2>
-            <p>Comfortable essentials. Effortless style.</p>
-          </div>
-
-          <div class="toolbar" aria-label="Product filter toolbar">
-            <div class="filter-group" id="productFilters" aria-label="Filter by category"></div>
-            <div class="toolbar-controls">
-              <label class="search-field" for="productSearch">
-                <span class="sr-only">Search products</span>
-                <img src="assets/icons/search.svg" alt="" />
-                <input id="productSearch" type="search" placeholder="Search products" aria-label="Search products by name" />
-              </label>
-              <label class="sort-field" for="productSort">
-                <span class="sr-only">Sort products</span>
-                <select id="productSort" aria-label="Sort products">
-                  <option value="featured">Featured</option>
-                  <option value="price-asc">Price: Low to High</option>
-                  <option value="price-desc">Price: High to Low</option>
-                  <option value="name-asc">Name: A to Z</option>
-                  <option value="name-desc">Name: Z to A</option>
-                </select>
-              </label>
-            </div>
-          </div>
-
-          <div id="productGrid" class="product-grid" aria-live="polite"></div>
-        </div>
-      </section>
-
-      <section class="story-section" id="story">
-        <div class="container story-grid">
-          <div class="story-copy">
-            <p class="eyebrow eyebrow-dark">MORE THAN A T-SHIRT</p>
-            <h2>More Than a T-Shirt</h2>
-            <p>
-              At CottonKotha, we believe everyday clothing should feel comfortable and express your individuality. We bring together thoughtful design,
-              versatile style, and a love for everyday essentials.
-            </p>
-          </div>
-
-          <div class="feature-list" aria-label="Brand features">
-            <article class="feature-item">
-              <div class="feature-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 100 18 9 9 0 000-18zm1 4.5v5.2l4.2 2.3-1 1.7-5.2-2.8V7.5h2z"/></svg>
-              </div>
-              <div>
-                <h3>Comfort for Every Day</h3>
-                <p>Breathable cotton blends designed to keep up with your routine.</p>
-              </div>
-            </article>
-
-            <article class="feature-item">
-              <div class="feature-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c3.2 0 5.8 2.5 5.8 5.7 0 1.4-.6 2.7-1.7 3.8l-2.6 2.3-2.4 2.3-2.6-2.5c-1.1-1-1.7-2.3-1.7-3.8 0-3.2 2.6-5.8 5.8-5.8zm0 2.3c-1.8 0-3.3 1.5-3.3 3.4 0 1.1.5 2.1 1.4 2.8l1.9 1.8 1.8-1.7c.9-.7 1.4-1.7 1.4-2.8 0-1.9-1.5-3.5-3.2-3.5z"/></svg>
-              </div>
-              <div>
-                <h3>Styles That Feel Like You</h3>
-                <p>Minimal, oversized, and graphic pieces made for personal expression.</p>
-              </div>
-            </article>
-
-            <article class="feature-item">
-              <div class="feature-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7.5A2.5 2.5 0 015.5 5h13A2.5 2.5 0 0121 7.5v9A2.5 2.5 0 0118.5 19h-13A2.5 2.5 0 013 16.5v-9zm2.5-.5a.5.5 0 00-.5.5v9c0 .3.2.5.5.5h13a.5.5 0 00.5-.5v-9a.5.5 0 00-.5-.5h-13zm2.2 3.4h8.6v2H7.7v-2zm0 3.5h6.8v2H7.7v-2z"/></svg>
-              </div>
-              <div>
-                <h3>Easy Online Ordering</h3>
-                <p>Browse, choose, and send your order through WhatsApp for a smooth handoff.</p>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="campaign-banner" aria-label="Campaign banner">
-        <div class="container campaign-inner">
-          <div class="campaign-copy">
-            <p class="eyebrow">NEW ARRIVAL</p>
-            <h2>Your Next Favorite Tee Is Here.</h2>
-            <p>Find your fit. Choose your color. Make it your story.</p>
-            <a href="#products" class="btn btn-primary">SHOP THE COLLECTION</a>
-          </div>
-        </div>
-      </section>
-
-      <section class="ordering-section">
-        <div class="container">
-          <div class="section-heading centered">
-            <p class="eyebrow eyebrow-dark">HOW TO ORDER</p>
-            <h2>How To Order</h2>
-          </div>
-
-          <div class="steps-grid">
-            <article class="step-card">
-              <div class="step-number">01</div>
-              <h3>Explore Your Style</h3>
-              <p>Browse the collection and select your favorite T-shirt.</p>
-            </article>
-            <article class="step-card">
-              <div class="step-number">02</div>
-              <h3>Choose Your Fit</h3>
-              <p>Select the available size, color, and quantity.</p>
-            </article>
-            <article class="step-card">
-              <div class="step-number">03</div>
-              <h3>Order with WhatsApp</h3>
-              <p>Send your selected items to CottonKotha for confirmation.</p>
-            </article>
-          </div>
-          <p class="step-note">Availability, delivery charge, and payment arrangements are confirmed with the business.</p>
-        </div>
-      </section>
-
-      <section class="faq-section" aria-labelledby="faq-title">
-        <div class="container faq-wrap">
-          <div class="section-heading">
-            <p class="eyebrow eyebrow-dark">FAQ</p>
-            <h2 id="faq-title">Frequently Asked Questions</h2>
-          </div>
-
-          <div class="faq-list">
-            <div class="faq-item">
-              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-1">
-                How can I place an order?
-              </button>
-              <div class="faq-answer" id="faq-1" hidden>
-                <p>Browse the collection, choose your preferred T-shirt, size, and color, then use the WhatsApp order button in the cart to send your selection to CottonKotha for confirmation.</p>
-              </div>
-            </div>
-
-            <div class="faq-item">
-              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-2">
-                How do I choose my T-shirt size?
-              </button>
-              <div class="faq-answer" id="faq-2" hidden>
-                <p>Use the size options shown on each product card or in the quick view modal. If you are unsure, contact the business through WhatsApp and ask for advice before ordering.</p>
-              </div>
-            </div>
-
-            <div class="faq-item">
-              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-3">
-                Which sizes are available?
-              </button>
-              <div class="faq-answer" id="faq-3" hidden>
-                <p>Available sizes depend on the product and are listed on each item. The business should confirm final stock and size availability before finalizing an order.</p>
-              </div>
-            </div>
-
-            <div class="faq-item">
-              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-4">
-                How can I confirm delivery charges?
-              </button>
-              <div class="faq-answer" id="faq-4" hidden>
-                <p>Delivery charge is configured in the storefront settings and displayed in the order summary. The business must confirm the final delivery charge before payment is arranged.</p>
-              </div>
-            </div>
-
-            <div class="faq-item">
-              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-5">
-                What payment methods are available?
-              </button>
-              <div class="faq-answer" id="faq-5" hidden>
-                <p>Payment methods must be configured and confirmed by the business before publishing. This landing page does not collect payment details directly.</p>
-              </div>
-            </div>
-
-            <div class="faq-item">
-              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-6">
-                Can I exchange or return an item?
-              </button>
-              <div class="faq-answer" id="faq-6" hidden>
-                <p>Return and exchange policy details must be configured and confirmed before publication. The business should publish a final policy before launching the storefront.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <footer class="site-footer" id="footer">
-      <div class="container footer-grid">
-        <div class="footer-brand-block">
-          <a href="#home" class="brand footer-brand" aria-label="CottonKotha home">
-            <img src="assets/logo.png" alt="CottonKotha logo" />
-            <span>CottonKotha</span>
-          </a>
-          <p class="tagline">Wear Your Story.</p>
-          <p class="footer-description">
-            CottonKotha creates premium everyday T-shirts for the way modern Bangladeshi life moves — comfortable, expressive, and easy to wear.
-          </p>
-        </div>
-
-        <div>
-          <h3>Navigation</h3>
-          <ul class="footer-links">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#products">Shop All</a></li>
-            <li><a href="#categories">Collections</a></li>
-            <li><a href="#story">About</a></li>
-          </ul>
-        </div>
-
-        <div>
-          <h3>Shop</h3>
-          <ul class="footer-links">
-            <li><a href="#products">Oversized Tees</a></li>
-            <li><a href="#products">Classic Cotton Tees</a></li>
-            <li><a href="#products">Graphic Tees</a></li>
-            <li><a href="#products">Minimalist Essentials</a></li>
-          </ul>
-        </div>
-
-        <div>
-          <h3>Contact</h3>
-          <ul class="footer-links contact-links">
-            <li>WhatsApp: <a id="footerWhatsAppLink" href="https://wa.me/REPLACE_WITH_BUSINESS_NUMBER" target="_blank" rel="noreferrer">Configure WhatsApp number</a></li>
-            <li>Facebook: <a href="#">Update Facebook page</a></li>
-            <li>Instagram: <a href="#">Update Instagram handle</a></li>
-            <li>Privacy Policy: <a href="#">Update privacy policy</a></li>
-            <li>Return &amp; Exchange: <a href="#">Update return policy</a></li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="footer-bottom">
-        <p>© <span id="year"></span> CottonKotha. All rights reserved.</p>
-      </div>
-    </footer>
-
-    <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
-      <div class="cart-header">
-        <div>
-          <p class="eyebrow eyebrow-dark">YOUR BAG</p>
-          <h2>Your Cart</h2>
-        </div>
-        <button class="icon-button close-cart" id="closeCart" type="button" aria-label="Close cart">
-          <img src="assets/icons/close.svg" alt="" />
-        </button>
-      </div>
-
-      <div class="cart-body">
-        <div id="cartItems" class="cart-items" aria-live="polite"></div>
-        <div class="empty-cart" id="emptyCart" hidden>
-          <p>Your cart is empty.</p>
-          <a href="#products" class="btn btn-primary">Discover styles</a>
-        </div>
-      </div>
-
-      <div class="cart-summary">
-        <div class="summary-row">
-          <span>Subtotal</span>
-          <strong id="cartSubtotal">৳0</strong>
-        </div>
-        <div class="summary-row">
-          <span>Delivery</span>
-          <strong id="cartDelivery">To be confirmed</strong>
-        </div>
-        <div class="summary-row total-row">
-          <span>Total</span>
-          <strong id="cartTotal">৳0</strong>
-        </div>
-        <button class="btn btn-primary cart-order" id="whatsappOrderButton" type="button">Order via WhatsApp</button>
-      </div>
-    </aside>
-
-    <div class="cart-overlay" id="cartOverlay" hidden></div>
-
-    <div class="modal" id="quickViewModal" aria-hidden="true">
-      <div class="modal-backdrop" data-close-modal="true"></div>
-      <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="quickViewTitle">
-        <button class="icon-button modal-close" id="closeQuickView" type="button" aria-label="Close quick view">
-          <img src="assets/icons/close.svg" alt="" />
-        </button>
-
-        <div class="modal-grid">
-          <img id="quickViewImage" src="" alt="" />
-          <div class="modal-details">
-            <p class="eyebrow eyebrow-dark">PRODUCT PREVIEW</p>
-            <h3 id="quickViewTitle">Product name</h3>
-            <p id="quickViewPrice" class="modal-price">৳0</p>
-            <p id="quickViewDescription" class="modal-description"></p>
-
-            <div class="variant-group">
-              <label>Size</label>
-              <div id="quickViewSizes" class="option-list" aria-label="Choose a size"></div>
-            </div>
-
-            <div class="variant-group">
-              <label>Color</label>
-              <div id="quickViewColors" class="swatch-list" aria-label="Choose a color"></div>
-            </div>
-
-            <div class="quantity-row">
-              <label for="quickViewQuantity">Quantity</label>
-              <div class="quantity-control compact">
-                <button type="button" data-quantity-action="decrease" aria-label="Decrease quantity">-</button>
-                <input id="quickViewQuantity" type="number" min="1" value="1" inputmode="numeric" />
-                <button type="button" data-quantity-action="increase" aria-label="Increase quantity">+</button>
-              </div>
-            </div>
-
-            <button id="addToCartFromModal" class="btn btn-primary modal-action" type="button">Add to Cart</button>
-          </div>
-        </div>
-      </div>
+<header class="site-header">
+  <div class="container header-inner">
+    <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="মেনু খুলুন" aria-expanded="false">☰</button>
+    <a class="brand" href="#home" aria-label="CottonKotha হোম">
+      <img src="assets/logo.png" alt="CottonKotha লোগো" onerror="this.style.display='none'" />
+      <span>Cotton<em>Kotha</em></span>
+    </a>
+    <nav class="main-nav" aria-label="প্রধান নেভিগেশন">
+      <a href="#home">হোম</a>
+      <a href="#shop">শপ</a>
+      <a href="#categories">ক্যাটাগরি</a>
+      <a href="#offer" class="nav-offer">অফার 🔥</a>
+      <a href="#about">আমাদের কথা</a>
+    </nav>
+    <form class="header-search" id="headerSearchForm" role="search">
+      <label class="sr-only" for="headerSearchInput">পণ্য খুঁজুন</label>
+      <input id="headerSearchInput" type="search" placeholder="টি-শার্ট খুঁজুন…" autocomplete="off" />
+      <button type="submit" aria-label="খুঁজুন">🔍</button>
+    </form>
+    <div class="header-actions">
+      <a class="icon-btn" href="#wishlist" aria-label="উইশলিস্ট">♡<span class="count-badge" id="wishlistCount" hidden>0</span></a>
+      <a class="icon-btn" href="#orders" aria-label="আমার অর্ডার">🧾</a>
+      <button class="icon-btn" id="cartBtn" type="button" aria-label="কার্ট খুলুন">🛒<span class="count-badge" id="cartCount" hidden>0</span></button>
     </div>
-  </body>
+  </div>
+  <nav class="mobile-nav" id="mobileNav" hidden aria-label="মোবাইল নেভিগেশন">
+    <a href="#home">🏠 হোম</a>
+    <a href="#shop">🛍️ শপ</a>
+    <a href="#categories">🗂️ ক্যাটাগরি</a>
+    <a href="#offer">🔥 অফার</a>
+    <a href="#wishlist">♡ উইশলিস্ট</a>
+    <a href="#orders">🧾 আমার অর্ডার</a>
+    <a href="#track">📦 অর্ডার ট্র্যাক করুন</a>
+    <a href="#about">ℹ️ আমাদের কথা</a>
+  </nav>
+</header>
+
+<main id="app" tabindex="-1"></main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="brand brand-footer" href="#home"><img src="assets/logo.png" alt="" onerror="this.style.display='none'" /><span>Cotton<em>Kotha</em></span></a>
+      <p>প্রিমিয়াম কটন টি-শার্ট — আরাম, মান আর স্টাইল, বাংলাদেশের প্রতিটি প্রান্তে।</p>
+      <p class="footer-social">
+        <a id="footerFacebook" href="#" target="_blank" rel="noopener">Facebook</a> ·
+        <a id="footerWhatsApp" href="#" target="_blank" rel="noopener">WhatsApp</a>
+      </p>
+    </div>
+    <nav aria-label="শপিং">
+      <h3>শপিং</h3>
+      <a href="#shop">সব পণ্য</a>
+      <a href="#offer">অফার</a>
+      <a href="#wishlist">উইশলিস্ট</a>
+      <a href="#cart">কার্ট</a>
+    </nav>
+    <nav aria-label="সহায়তা">
+      <h3>সহায়তা</h3>
+      <a href="#track">অর্ডার ট্র্যাক করুন</a>
+      <a href="#orders">আমার অর্ডার</a>
+      <a href="#policy/delivery">ডেলিভারি নীতি</a>
+      <a href="#policy/return">রিটার্ন ও এক্সচেঞ্জ</a>
+      <a href="#policy/privacy">প্রাইভেসি পলিসি</a>
+    </nav>
+    <div>
+      <h3>যোগাযোগ</h3>
+      <p id="footerContact">WhatsApp / মোবাইল: শীঘ্রই যোগ করা হবে</p>
+      <p id="footerEmail" hidden></p>
+      <p id="footerAddress" hidden></p>
+      <p id="footerDelivery">ডেলিভারি: ঢাকার ভিতরে ৳৬০, ঢাকার বাইরে ৳১২০<br />৳১,৫০০+ অর্ডারে ফ্রি ডেলিভারি</p>
+      <p><a class="admin-link" href="#admin">অ্যাডমিন</a></p>
+    </div>
+  </div>
+  <div class="footer-bottom">© <span id="year"></span> CottonKotha — সর্বস্বত্ব সংরক্ষিত</div>
+</footer>
+
+<div class="overlay" id="overlay" hidden></div>
+<aside class="cart-drawer" id="cartDrawer" aria-label="কার্ট" aria-hidden="true">
+  <div class="drawer-head">
+    <h2>🛒 আপনার কার্ট <span id="drawerCount"></span></h2>
+    <button class="icon-btn" id="closeDrawerBtn" type="button" aria-label="কার্ট বন্ধ করুন">✕</button>
+  </div>
+  <div id="drawerBody"></div>
+</aside>
+
+<div class="toast-wrap" id="toastWrap" aria-live="polite"></div>
+<div class="sr-only" id="liveStatus" aria-live="polite"></div>
+</body>
 </html>

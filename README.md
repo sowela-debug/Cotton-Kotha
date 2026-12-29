@@ -1,139 +1,82 @@
-# CottonKotha Landing Page
+# CottonKotha — সম্পূর্ণ ই-কমার্স সাইট
 
-A premium, mobile-friendly storefront landing page for CottonKotha, built with plain HTML, CSS, and JavaScript for static hosting.
+বাংলাদেশের জন্য প্রিমিয়াম কটন টি-শার্টের সম্পূর্ণ অনলাইন দোকান।
+Plain HTML + CSS + JavaScript — কোনো build step বা backend লাগে না, GitHub Pages-এ সরাসরি চলবে।
 
-## Project structure
+## ফাইলসমূহ
 
-- `index.html` — page structure and SEO metadata
-- `style.css` — visual design, responsive layout, and cart/modal styling
-- `script.js` — product catalog, cart logic, sort/filter/search, and WhatsApp order flow
-- `assets/` — local brand and product placeholders
-- `robots.txt` — crawler instructions for static hosting
-- `sitemap.xml` — sitemap placeholder for deployment
+- `index.html` — পেজের কাঠামো, হেডার/ফুটার, SEO meta
+- `style.css` — পুরো ডিজাইন (মোবাইল-ফার্স্ট, responsive)
+- `script.js` — দোকানের সব লজিক: পণ্য, কার্ট, চেকআউট, অর্ডার, অ্যাডমিন
+- `assets/` — লোগো, হিরো ছবি, পণ্যের ছবি, আইকন (আগের repo-তেই আছে)
 
-## Run locally
+## যা যা আছে
 
-Because this is a static site, you can open `index.html` directly in the browser or serve it locally with any basic web server.
+- হোমপেজ: হিরো, ক্যাটাগরি, জনপ্রিয় পণ্য, অফার, বিশ্বাসের ব্যাজ
+- শপ: সার্চ, ক্যাটাগরি/সাইজ/দামের ফিল্টার, সর্টিং
+- পণ্যের পেজ: রং ও সাইজ বাছাই, সাইজ চার্ট, পরিমাণ, Buy Now, সম্পর্কিত পণ্য
+- কার্ট: ড্রয়ার + কার্ট পেজ, প্রোমো কোড, ফ্রি ডেলিভারির প্রোগ্রেস বার
+- চেকআউট: নাম/মোবাইল (BD নম্বর যাচাই)/ঠিকানা, ঢাকার ভিতরে-বাইরে ডেলিভারি চার্জ,
+  ক্যাশ অন ডেলিভারি ও ম্যানুয়াল বিকাশ (TrxID)
+- অর্ডার কনফার্মেশন (অর্ডার নম্বর CK-YYYYMMDD-XXXX), WhatsApp-এ অর্ডার পাঠানোর বাটন
+- উইশলিস্ট, আমার অর্ডার, অর্ডার ট্র্যাকিং (স্ট্যাটাস ধাপসহ)
+- ডেলিভারি/রিটার্ন/প্রাইভেসি নীতিমালা ও আমাদের কথা পেজ
+- অ্যাডমিন প্যানেল (`#admin`, ফুটারে লিংক)
 
-Example with Python:
+## লঞ্চের আগে অবশ্যই বসাতে হবে
+
+`script.js`-এর একদম উপরে `STORE_CONFIG`-এ:
+
+| তথ্য | উদাহরণ |
+|---|---|
+| `whatsappNumber` | `"8801XXXXXXXXX"` (দেশের কোডসহ) |
+| `bkashNumber` | `"01XXXXXXXXX"` |
+| `facebookUrl` | Facebook পেজের আসল লিংক |
+| `deliveryInsideDhaka` / `deliveryOutsideDhaka` | 60 / 120 (প্রয়োজনে বদলান) |
+| `freeDeliveryOver` | 1500 |
+| `promoCodes` | `{ COTTON10: 10 }` = কোড : ছাড়ের % |
+
+এগুলো অ্যাডমিন পেজ থেকেও বদলানো যায় (নিচে দেখুন), তবে **সব ভিজিটরের জন্য
+স্থায়ীভাবে** বদলাতে `STORE_CONFIG`-এ বসিয়ে GitHub-এ আপলোড করাই সঠিক উপায়।
+
+## অ্যাডমিন পেজ (`#admin`) থেকে যা বদলানো যায়
+
+- **দোকানের সেটিংস:** নাম, ট্যাগলাইন, হিরো হেডিং/সাবটেক্সট, ঘোষণা বার,
+  WhatsApp/বিকাশ নম্বর, ফোন, ইমেইল, ঠিকানা, Facebook লিংক,
+  ডেলিভারি চার্জ (ভিতরে/বাইরে), ফ্রি ডেলিভারির সীমা, মুদ্রার চিহ্ন
+- **প্রোমো কোড:** যোগ/এডিট/মুছুন (কোড, ছাড়ের %, সর্বনিম্ন অর্ডার)
+- **পণ্য:** যোগ/এডিট/মুছুন — নাম, ক্যাটাগরি, দাম, আগের দাম, স্টক, ব্যাজ,
+  রেটিং, রিভিউ সংখ্যা, বিবরণ, কাপড়ের তথ্য, সাইজ, রং (নাম:#হেক্স),
+  ছবির পাথ/URL অথবা ডিভাইস থেকে ছবি আপলোড
+- **নীতিমালা ও কনটেন্ট:** আমাদের কথা, ডেলিভারি, রিটার্ন, প্রাইভেসি লেখা
+- **অর্ডার:** তালিকা দেখা ও স্ট্যাটাস বদলানো
+- **ব্যাকআপ:** সবকিছু এক JSON ফাইলে এক্সপোর্ট, ইমপোর্ট করে ফিরিয়ে আনা,
+  সব ডিফল্টে রিসেট
+
+> ⚠️ **সীমাবদ্ধতা (সৎভাবে):** এটি স্ট্যাটিক সাইট — অ্যাডমিনের পরিবর্তন ও
+> অর্ডার **শুধু ওই ব্রাউজারেই** (localStorage) সেভ হয়। ক্রেতার অর্ডার দোকানে
+> পৌঁছায় WhatsApp বাটনের মাধ্যমে। সব ডিভাইসে একই অর্ডার/স্টক, আসল অনলাইন
+> পেমেন্ট (কার্ড/বিকাশ গেটওয়ে) ও লাইভ ইনভেন্টরির জন্য ভবিষ্যতে ব্যাকএন্ড
+> (যেমন Firebase/Supabase বা নিজের সার্ভার) যোগ করতে হবে।
+
+## GitHub Pages-এ আপলোড
+
+1. এই ফোল্ডারের `index.html`, `style.css`, `script.js`, `README.md`
+   repo-র root-এ আপলোড করুন (পুরোনো ফাইল replace হবে, `assets/` আগেরটাই থাকবে)।
+2. GitHub repo → **Settings → Pages** → Branch: `main`, Folder: `/ (root)` → Save।
+3. কিছুক্ষণ পর সাইট লাইভ হবে: `https://<username>.github.io/Cotton-Kotha/`
+
+## পণ্য বদলানো (স্থায়ীভাবে)
+
+`script.js`-এর `DEFAULT_PRODUCTS` তালিকায় প্রতিটি পণ্যের নাম, দাম, ক্যাটাগরি,
+রং, সাইজ, ব্যাজ ও ছবির পাথ (`assets/products/...`) আছে — সেখানে এডিট করে
+আপলোড করলেই সব ভিজিটর নতুন তথ্য দেখবে।
+
+## লোকালি চালানো
+
+`index.html` ব্রাউজারে খুললেই চলবে, অথবা:
 
 ```bash
-cd "d:\Slow Learner\Cotton Kotha FB Page\Website files\edit with vscode"
-python -m http.server 8000
+python3 -m http.server 8000
+# তারপর http://localhost:8000
 ```
-
-Then open `http://localhost:8000` in a browser.
-
-## Replace brand assets
-
-- Logo: change `assets/logo.png`
-- Hero image: replace `assets/hero-models.png`
-- Product images: edit files in `assets/products/`
-- Icons: update the SVGs in `assets/icons/`
-
-## Update products
-
-Edit the `products` array in `script.js`.
-
-Each product item includes:
-
-- `id`
-- `name`
-- `category`
-- `price`
-- `description`
-- `image`
-- `sizes`
-- `colors`
-- `badge`
-
-The landing page automatically reflects your catalog changes in the product grid, filters, and cart.
-
-## WhatsApp configuration
-
-Open `script.js` and update:
-
-```js
-const STORE_CONFIG = {
-  brandName: "CottonKotha",
-  currency: "BDT",
-  whatsappNumber: "REPLACE_WITH_BUSINESS_NUMBER",
-  deliveryCharge: 0
-};
-```
-
-- Replace the placeholder number with the real business WhatsApp number.
-- Set a delivery charge if the business has a confirmed rate.
-- Keep `0` when the delivery fee is not yet finalized.
-
-## Update brand colors
-
-Edit the CSS variables in `style.css`:
-
-```css
-:root {
-  --teal-900: #175058;
-  --forest-900: #163d36;
-  --ivory-100: #f4efe5;
-  --gold-500: #c6a56b;
-}
-```
-
-## Contact and policy placeholders
-
-The footer contains editable placeholders for:
-
-- WhatsApp number
-- Facebook page
-- Instagram handle
-- Privacy Policy
-- Return and Exchange policy
-
-Replace those placeholder links before launch.
-
-## GitHub Pages deployment
-
-1. Push this folder to a GitHub repository.
-2. In GitHub, open the repository.
-3. Go to Settings → Pages.
-4. Select the branch that contains the site, usually `main`.
-5. Ensure the root folder is used for GitHub Pages hosting.
-6. Save the settings and wait for the deployment to finish.
-
-## Features that need backend/external services
-
-These are intentionally left as front-end placeholders:
-
-- real payment processing
-- live inventory tracking
-- customer accounts
-- email marketing tools
-- real analytics configuration
-- verified business policies
-
-## LocalStorage note
-
-The cart is stored in browser LocalStorage for demo purposes. It is not secure order storage and is not suitable for handling sensitive customer information.
-
-## Pre-launch checklist
-
-Before publishing to production, confirm the following:
-
-- Replace placeholder WhatsApp number
-- Replace demo product data with real inventory information
-- Confirm delivery charges and policies
-- Upload final brand photography and real logo files
-- Add verified contact details and social links
-- Review legal, privacy, and refund requirements
-- test the site in desktop and mobile browsers
-- ensure all links and CTAs work properly
-
-## Search visibility note
-
-Search ranking depends on content quality, live business information, domain authority, backlinks, competition, and indexing. Metadata alone does not guarantee ranking.
-
-## Limitations
-
-- This is a static storefront and not a complete e-commerce backend.
-- WhatsApp is used as an inquiry and order handoff tool, not as a payment system.
-- Customer reviews, ratings, and claims are intentionally placeholder-based until verified.
